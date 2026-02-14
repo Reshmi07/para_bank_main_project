@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-13T15:22:57 IST" name="Default suite" finished-at="2026-02-13T15:23:24 IST" duration-ms="27313">
+    <groups>
+    </groups>
+    <test started-at="2026-02-13T15:22:57 IST" name="Default test" finished-at="2026-02-13T15:23:24 IST" duration-ms="27313">
+      <class name="Test_main.Test_class_main">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Test_main.Test_class_main@1fa121e2]" started-at="2026-02-13T15:22:57 IST" name="setup" finished-at="2026-02-13T15:23:03 IST" duration-ms="6377" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="reg()[pri:0, instance:Test_main.Test_class_main@1fa121e2]" started-at="2026-02-13T15:23:03 IST" name="reg" finished-at="2026-02-13T15:23:07 IST" duration-ms="3721" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reg -->
+        <test-method is-config="true" signature="aftermethod(org.testng.ITestResult)[pri:0, instance:Test_main.Test_class_main@1fa121e2]" started-at="2026-02-13T15:23:07 IST" name="aftermethod" finished-at="2026-02-13T15:23:07 IST" duration-ms="18" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=reg status=SUCCESS method=Test_class_main.reg()[pri:0, instance:Test_main.Test_class_main@1fa121e2] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method signature="lo()[pri:1, instance:Test_main.Test_class_main@1fa121e2]" started-at="2026-02-13T15:23:07 IST" name="lo" finished-at="2026-02-13T15:23:10 IST" duration-ms="2678" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lo -->
+        <test-method is-config="true" signature="aftermethod(org.testng.ITestResult)[pri:0, instance:Test_main.Test_class_main@1fa121e2]" started-at="2026-02-13T15:23:10 IST" name="aftermethod" finished-at="2026-02-13T15:23:10 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=lo status=SUCCESS method=Test_class_main.lo()[pri:1, instance:Test_main.Test_class_main@1fa121e2] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method signature="openccount()[pri:2, instance:Test_main.Test_class_main@1fa121e2]" started-at="2026-02-13T15:23:10 IST" name="openccount" finished-at="2026-02-13T15:23:11 IST" duration-ms="1879" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openccount -->
+        <test-method is-config="true" signature="aftermethod(org.testng.ITestResult)[pri:0, instance:Test_main.Test_class_main@1fa121e2]" started-at="2026-02-13T15:23:11 IST" name="aftermethod" finished-at="2026-02-13T15:23:11 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=openccount status=SUCCESS method=Test_class_main.openccount()[pri:2, instance:Test_main.Test_class_main@1fa121e2] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method signature="accountoverview()[pri:3, instance:Test_main.Test_class_main@1fa121e2]" started-at="2026-02-13T15:23:11 IST" name="accountoverview" finished-at="2026-02-13T15:23:13 IST" duration-ms="1369" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- accountoverview -->
+        <test-method is-config="true" signature="aftermethod(org.testng.ITestResult)[pri:0, instance:Test_main.Test_class_main@1fa121e2]" started-at="2026-02-13T15:23:13 IST" name="aftermethod" finished-at="2026-02-13T15:23:13 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=accountoverview status=SUCCESS method=Test_class_main.accountoverview()[pri:3, instance:Test_main.Test_class_main@1fa121e2] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method signature="transferfunds()[pri:4, instance:Test_main.Test_class_main@1fa121e2]" started-at="2026-02-13T15:23:13 IST" name="transferfunds" finished-at="2026-02-13T15:23:14 IST" duration-ms="1331" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- transferfunds -->
+        <test-method is-config="true" signature="aftermethod(org.testng.ITestResult)[pri:0, instance:Test_main.Test_class_main@1fa121e2]" started-at="2026-02-13T15:23:14 IST" name="aftermethod" finished-at="2026-02-13T15:23:14 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=transferfunds status=SUCCESS method=Test_class_main.transferfunds()[pri:4, instance:Test_main.Test_class_main@1fa121e2] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method signature="billpayment()[pri:5, instance:Test_main.Test_class_main@1fa121e2]" started-at="2026-02-13T15:23:14 IST" name="billpayment" finished-at="2026-02-13T15:23:17 IST" duration-ms="2427" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- billpayment -->
+        <test-method is-config="true" signature="aftermethod(org.testng.ITestResult)[pri:0, instance:Test_main.Test_class_main@1fa121e2]" started-at="2026-02-13T15:23:17 IST" name="aftermethod" finished-at="2026-02-13T15:23:17 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=billpayment status=SUCCESS method=Test_class_main.billpayment()[pri:5, instance:Test_main.Test_class_main@1fa121e2] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method signature="updatecontact()[pri:6, instance:Test_main.Test_class_main@1fa121e2]" started-at="2026-02-13T15:23:17 IST" name="updatecontact" finished-at="2026-02-13T15:23:19 IST" duration-ms="2357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updatecontact -->
+        <test-method is-config="true" signature="aftermethod(org.testng.ITestResult)[pri:0, instance:Test_main.Test_class_main@1fa121e2]" started-at="2026-02-13T15:23:19 IST" name="aftermethod" finished-at="2026-02-13T15:23:19 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=updatecontact status=SUCCESS method=Test_class_main.updatecontact()[pri:6, instance:Test_main.Test_class_main@1fa121e2] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method signature="requestloan()[pri:7, instance:Test_main.Test_class_main@1fa121e2]" started-at="2026-02-13T15:23:19 IST" name="requestloan" finished-at="2026-02-13T15:23:20 IST" duration-ms="1409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- requestloan -->
+        <test-method is-config="true" signature="aftermethod(org.testng.ITestResult)[pri:0, instance:Test_main.Test_class_main@1fa121e2]" started-at="2026-02-13T15:23:20 IST" name="aftermethod" finished-at="2026-02-13T15:23:20 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=requestloan status=SUCCESS method=Test_class_main.requestloan()[pri:7, instance:Test_main.Test_class_main@1fa121e2] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method signature="logout()[pri:8, instance:Test_main.Test_class_main@1fa121e2]" started-at="2026-02-13T15:23:20 IST" name="logout" finished-at="2026-02-13T15:23:21 IST" duration-ms="853" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="aftermethod(org.testng.ITestResult)[pri:0, instance:Test_main.Test_class_main@1fa121e2]" started-at="2026-02-13T15:23:21 IST" name="aftermethod" finished-at="2026-02-13T15:23:21 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=logout status=SUCCESS method=Test_class_main.logout()[pri:8, instance:Test_main.Test_class_main@1fa121e2] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Test_main.Test_class_main@1fa121e2]" started-at="2026-02-13T15:23:21 IST" name="teardown" finished-at="2026-02-13T15:23:24 IST" duration-ms="2507" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- Test_main.Test_class_main -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

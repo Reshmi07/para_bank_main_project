@@ -1,0 +1,166 @@
+package Test_main;
+
+import java.time.Duration;
+
+import org.openqa.selenium.support.ui.WebDriverWait;
+
+
+import Base_main.Base_class_main;
+import Pages_main.AccountOverview_main;
+import Pages_main.BankOperations_main;
+import Pages_main.Register_main;
+import Pages_main.login_main;
+import Pages_main.services_main;
+
+
+public class Test_class_main extends Base_class_main {
+	@org.testng.annotations.Test(priority = 0)
+
+	public void reg() {
+		test = extent.createTest("Register New User");
+		
+		WebDriverWait wait=new WebDriverWait(driver,Duration.ofSeconds(20) );
+		
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+		Register_main r=new Register_main(driver);
+		
+		r.myregister();
+
+		  
+		
+		
+		
+		r.first("reshmi");
+		r. last("kr");
+		r.addr("ernakulam");
+		
+		r.city1("kochi");
+		r.state1("kerala");
+		r. zipcode1("1234567");
+		r.phone("9876533345");
+		r. ssn1("324");
+		r.username("rechu1");
+		
+		r.password("123456");
+		r.confirm("123456");
+		
+		r. register1();
+	}
+	@org.testng.annotations.Test(priority = 1)
+
+	public void lo() {
+		test = extent.createTest("Login");
+	WebDriverWait wait=new WebDriverWait(driver,Duration.ofSeconds(20) );
+		
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+		login_main l=new login_main(driver);
+		 l.clickLogout();
+		
+		l.username("rechu1");
+		l. pass("123456");
+		
+		 
+
+		l.mylogin();
+		
+		
+		
+	}
+	@org.testng.annotations.Test(priority = 2)
+	public void openccount() {
+		 test = extent.createTest("Open New Account");
+		 driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+
+	       
+	        services_main s = new services_main(driver);
+	        s.clickOpenNewAccount();
+	        s.selectType("SAVINGS");
+	        s.selectFromAccount();
+	        s.submit();
+		
+		
+		
+	}
+	@org.testng.annotations.Test(priority = 3)
+    public void accountoverview() {
+		test = extent.createTest("Account Overview");
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+        AccountOverview_main a = new AccountOverview_main(driver);
+
+        a.clickAccountsOverview();
+        a.clickFirstAccount();
+    }
+
+	@org.testng.annotations.Test(priority = 4)
+    public void transferfunds() {
+		 test = extent.createTest("Transfer Funds");
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+        AccountOverview_main a = new AccountOverview_main(driver);
+
+        a.clickTransferFunds();
+        a.enterTransferAmount("100");
+        a.selectTransferFromAccount();
+        a.selectTransferToAccount();
+        a.submitTransfer();
+    }
+
+	@org.testng.annotations.Test(priority = 5)
+    public void billpayment() {
+		 test = extent.createTest("Bill Payment");
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+        BankOperations_main m = new BankOperations_main(driver);
+
+        m.clickBillPay();
+        m.enterPayeeName("John");
+        m.enterPayeeAddress("MG Road");
+        m.enterPayeeCity("Kochi");
+        m.enterPayeeState("Kerala");
+        m.enterPayeeZip("682001");
+        m.enterPayeePhone("9876543210");
+        m.enterPayeeAccount("12345");
+        m.enterVerifyAccount("12345");
+        m.enterBillAmount("50");
+        m.selectBillFromAccount();
+        m.submitBillPayment();
+    }
+
+	@org.testng.annotations.Test(priority = 6)
+    public void updatecontact() {
+		test = extent.createTest("Update Contact Info");
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+        BankOperations_main m = new BankOperations_main(driver);
+
+        m.clickUpdateContact();
+        m.clearAndEnterFirstName("Reshmi");
+        m.clearAndEnterLastName("KR");
+        m.clearAndEnterStreet("MG Road");
+        m.clearAndEnterCity("Kochi");
+        m.clearAndEnterState("Kerala");
+        m.clearAndEnterZip("682001");
+        m.clearAndEnterPhone("9876543210");
+        m.submitUpdateContact();
+    }
+
+	@org.testng.annotations.Test(priority = 7)
+    public void requestloan() {
+		test = extent.createTest("Request Loan");
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+        BankOperations_main m = new BankOperations_main(driver);
+
+        m.clickRequestLoan();
+        m.enterLoanAmount("1000");
+        m.enterDownPayment("100");
+        m.selectLoanFromAccount();
+        m.submitLoan();
+    }
+
+	@org.testng.annotations.Test(priority = 8)
+    public void logout() {
+		test = extent.createTest("Logout");
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+        BankOperations_main m = new BankOperations_main(driver);
+
+        m.clickLogout();
+    }
+
+	}
