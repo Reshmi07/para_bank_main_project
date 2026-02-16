@@ -34,7 +34,7 @@ public class services_main {
 
     public void selectFromAccount() {
         Select s = new Select(fromAccount);
-        s.selectByIndex(0);            // picks first available account
+        s.selectByIndex(0);            
     }
 
     public void submit() {
