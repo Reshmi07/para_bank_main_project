@@ -33,5 +33,13 @@ import org.openqa.selenium.support.PageFactory;
 		 public void clickLogout() {
 			 logoutbtn.click();
 			 }
+		 public String getPageTitle() {
+		        return driver.getTitle();
+		    }
+
+		    public boolean getLoginForm() {
+		        return uname.isDisplayed();
+		    }
+
 
 }

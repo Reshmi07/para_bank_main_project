@@ -6,9 +6,17 @@
       <class name="Test_main.Test_class_main">
         <methods>
           <include name="reg"/>
+          <include name="openccount"/>
+          <include name="logout"/>
+          <include name="updatecontact"/>
+          <include name="lo"/>
           <include name="teardown"/>
+          <include name="accountoverview"/>
           <include name="aftermethod"/>
+          <include name="requestloan"/>
           <include name="setup"/>
+          <include name="billpayment"/>
+          <include name="transferfunds"/>
         </methods>
       </class> <!-- Test_main.Test_class_main -->
     </classes>

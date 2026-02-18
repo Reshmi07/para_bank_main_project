@@ -41,6 +41,9 @@ public class services_main {
     	
     	submitbtn.click();
     	}
+    public String getPageTitle() {
+        return driver.getTitle();
+    }
 }
 
 

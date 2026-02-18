@@ -143,4 +143,8 @@ public class BankOperations_main {
     public void clickLogout() { 
     	logoutLink.click();
     	}
+    //Assertion methods for billpayment, updatecontact, requestloan
+    public String getPageTitle() {
+        return driver.getTitle();
+    }
 }

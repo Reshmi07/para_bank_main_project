@@ -80,6 +80,9 @@ public class Register_main {
 			public void register1() {
 				regclick.click();
 			}
+			public String getPageTitle() {
+		        return driver.getTitle();
+		    }
 
 			
 			

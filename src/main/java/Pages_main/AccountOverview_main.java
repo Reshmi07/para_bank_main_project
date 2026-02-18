@@ -13,6 +13,8 @@ public class AccountOverview_main {
     //  Accounts Overview 
     @FindBy(xpath = "//a[text()='Accounts Overview']") WebElement overviewLink;
     @FindBy(xpath = "//table[@id='accountTable']//child::a") WebElement firstAccountLink;
+    @FindBy(id = "accountTable") WebElement accountTable;
+
 
     // -------- Transfer Funds 
     @FindBy(xpath = "//a[text()='Transfer Funds']") WebElement transferLink;
@@ -56,4 +58,11 @@ public class AccountOverview_main {
     public void submitTransfer() {
     	transferBtn.click(); 
     	}
+    public String getPageTitle() {
+        return driver.getTitle();
+    }
+
+    public boolean getAccountTable() {
+        return accountTable.isDisplayed();
+    }
 }
